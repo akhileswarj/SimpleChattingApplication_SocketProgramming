@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# NetBeans / IDE build folders
+build/
+dist/
+nbproject/private/
+.nb-gradle/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
